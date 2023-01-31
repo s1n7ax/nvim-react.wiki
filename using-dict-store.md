@@ -1,5 +1,10 @@
 # Using dict store
 
+:warning: Important!
+
+- Arrays in the store is not possible at the moment. (I'm still figuring out how
+  to properly tackle the store problems.)
+
 ## Example
 
 ```lua
@@ -55,6 +60,9 @@ end, 2000)
 ```
 
 ## BE AWARE OF FOLLOWING RULES/BEHAVIOUR
+
+- Arrays in the store is not possible at the moment. (I'm still figuring out how
+  to properly tackle the store problems.)
 
 - You are not allowed to create an store inside an effect or component
 
